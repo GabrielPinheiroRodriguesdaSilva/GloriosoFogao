@@ -1,0 +1,68 @@
+<div class="produto-page">
+
+  <div class="produto-container">
+
+    <div class="imagem">
+
+      <img [src]="produto.imagem">
+
+    </div>
+
+    <div class="info">
+
+      <span class="categoria">
+        {{ produto.categoria }}
+      </span>
+
+      <h1>
+        {{ produto.nome }}
+      </h1>
+
+      <div class="avaliacao">
+
+        ★★★★★
+
+        <span>(124 avaliações)</span>
+
+      </div>
+
+      <h2>
+        R$ {{ produto.preco }}
+      </h2>
+
+      <p>
+        {{ produto.descricao }}
+      </p>
+
+      <h3>Tamanho</h3>
+
+      <div class="tamanhos">
+
+        <button>P</button>
+        <button>M</button>
+        <button>G</button>
+        <button>GG</button>
+
+      </div>
+
+      <div class="acoes">
+
+        <button
+    class="carrinho"
+    (click)="adicionarCarrinho()">
+
+        Adicionar ao Carrinho
+
+        </button>
+
+        <button class="comprar">
+          Comprar Agora
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

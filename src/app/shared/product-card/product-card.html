@@ -1,0 +1,21 @@
+<div class="card-produto">
+
+  <div class="img-container">
+    <img [src]="imagem" [alt]="nome">
+  </div>
+
+  <div class="info">
+
+    <h3>{{ nome }}</h3>
+
+    <span class="preco">
+      R$ {{ preco }}
+    </span>
+
+    <button [routerLink]="['/produto', id]">
+  COMPRAR
+</button>
+
+  </div>
+
+</div>

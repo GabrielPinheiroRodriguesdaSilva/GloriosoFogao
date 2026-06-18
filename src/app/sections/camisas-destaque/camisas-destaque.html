@@ -1,0 +1,26 @@
+<section class="destaques">
+
+  <div class="container">
+
+    <h2>
+      CAMISAS EM DESTAQUE
+    </h2>
+
+    <div class="grid">
+
+      @for(produto of produtos; track produto.nome) {
+
+        <app-product-card
+        [id]="produto.id"
+        [nome]="produto.nome"
+        [preco]="produto.preco"
+        [imagem]="produto.imagem">
+</app-product-card>
+
+      }
+
+    </div>
+
+  </div>
+
+</section>

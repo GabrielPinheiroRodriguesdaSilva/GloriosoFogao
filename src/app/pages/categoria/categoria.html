@@ -1,0 +1,27 @@
+<div class="categoria">
+
+  <div class="container">
+
+    <h1>
+      {{ categoria.toUpperCase() }}
+    </h1>
+
+    
+    <div class="grid">
+
+      @for(produto of produtos; track produto.id) {
+
+        <app-product-card
+          [id]="produto.id"
+          [nome]="produto.nome"
+          [preco]="produto.preco"
+          [imagem]="produto.imagem">
+        </app-product-card>
+
+      }
+
+    </div>
+
+  </div>
+
+</div>

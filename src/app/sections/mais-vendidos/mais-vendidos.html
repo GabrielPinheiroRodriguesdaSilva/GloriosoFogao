@@ -1,0 +1,28 @@
+<section class="mais-vendidos">
+
+  <div class="container">
+
+    <h2>MAIS VENDIDOS</h2>
+
+    <div class="carousel">
+
+      @for(produto of produtos; track produto.nome) {
+
+        <div class="item">
+
+          <app-product-card
+            [id]="produto.id"
+            [nome]="produto.nome"
+            [preco]="produto.preco"
+            [imagem]="produto.imagem">
+</app-product-card>
+
+        </div>
+
+      }
+
+    </div>
+
+  </div>
+
+</section>

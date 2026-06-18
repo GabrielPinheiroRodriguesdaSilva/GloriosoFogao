@@ -1,0 +1,30 @@
+.destaques {
+  background: #111;
+  padding: 100px 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.destaques h2 {
+  color: white;
+
+  font-size: 42px;
+
+  font-weight: 800;
+
+  margin-bottom: 50px;
+
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 30px;
+}
