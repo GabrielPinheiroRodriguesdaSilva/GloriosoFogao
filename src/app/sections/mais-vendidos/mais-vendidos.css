@@ -1,0 +1,42 @@
+.mais-vendidos {
+  background: #0f0f0f;
+  padding: 100px 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.mais-vendidos h2 {
+  color: white;
+  text-align: center;
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 50px;
+}
+
+.carousel {
+  display: flex;
+  gap: 25px;
+
+  overflow-x: auto;
+
+  scroll-behavior: smooth;
+
+  padding-bottom: 15px;
+}
+
+.carousel::-webkit-scrollbar {
+  height: 8px;
+}
+
+.carousel::-webkit-scrollbar-thumb {
+  background: #c9a24a;
+  border-radius: 10px;
+}
+
+.item {
+  min-width: 300px;
+}

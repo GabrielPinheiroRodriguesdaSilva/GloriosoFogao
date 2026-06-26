@@ -1,0 +1,35 @@
+<div class="login-page">
+
+  <div class="card-login">
+
+    <h1>Entrar</h1>
+
+    <input
+      type="email"
+      placeholder="E-mail"
+      [(ngModel)]="email">
+
+    <input
+      type="password"
+      placeholder="Senha"
+      [(ngModel)]="senha">
+
+    <button (click)="entrar()">
+
+      ENTRAR
+
+    </button>
+
+    <p>
+
+      Não possui conta?
+
+      <a routerLink="/cadastro">
+        Criar conta
+      </a>
+
+    </p>
+
+  </div>
+
+</div>

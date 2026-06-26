@@ -1,0 +1,49 @@
+.hero {
+  height: 85vh;
+
+  background-image: url('/img/banner.jpg');
+  background-size: cover;
+  background-position: center;
+
+  position: relative;
+}
+
+.overlay {
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,.5);
+
+  display: flex;
+  align-items: center;
+}
+
+.content {
+  margin-left: 10%;
+  color: white;
+}
+
+.content h1 {
+  font-size: 80px;
+  font-weight: 800;
+}
+
+.content span {
+  color: #c9a24a;
+}
+
+.content p {
+  font-size: 22px;
+  margin: 20px 0;
+}
+
+.content button {
+  padding: 15px 35px;
+
+  border: none;
+
+  background: #c9a24a;
+  color: white;
+
+  font-weight: bold;
+}

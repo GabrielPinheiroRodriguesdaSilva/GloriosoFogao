@@ -1,0 +1,32 @@
+.search {
+  display: flex;
+  align-items: center;
+}
+
+.search input {
+
+  width: 350px;
+
+  padding: 12px;
+
+  border: none;
+
+  outline: none;
+
+  background: #1f1f1f;
+
+  color: white;
+}
+
+.search button {
+
+  padding: 12px 18px;
+
+  border: none;
+
+  background: #c9a24a;
+
+  color: white;
+
+  cursor: pointer;
+}
